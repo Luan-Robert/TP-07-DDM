@@ -41,6 +41,12 @@ class MainActivity : AppCompatActivity() {
             val intent = Intent(this, LoginEmailActivity::class.java)
             startActivity(intent)
         }
+
+        // Botão para criar nova conta
+        binding.btnRegister.setOnClickListener {
+            val intent = Intent(this, RegisterActivity::class.java)
+            startActivity(intent)
+        }
     }
 
     // Função que CRIA e LANÇA a tela da FirebaseUI
