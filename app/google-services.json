@@ -12,7 +12,12 @@
           "package_name": "br.unisanta.appfirebase"
         }
       },
-      "oauth_client": [],
+      "oauth_client": [
+        {
+          "client_id": "495726499086-8pkvqukaeugre35ptuo6aok7akpeiu3t.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
       "api_key": [
         {
           "current_key": "AIzaSyCN_EhN9KfHjTx8_weqSy4C2k437laICVA"
